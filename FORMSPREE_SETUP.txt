@@ -1,0 +1,35 @@
+============================================
+  FORM ID – Sirf Formspree se milta hai
+============================================
+
+Form ID hum nahi bana sakte. Ye code Formspree (formspree.io) tabhi deta hai jab aap wahan form banate ho. Aapko ye 1 baar karna hoga:
+
+STEP 1: Browser me jao
+   https://formspree.io
+
+STEP 2: Sign up (free)
+   Email se ya Google se account banao.
+
+STEP 3: New form banao
+   "New form" / "Create form" pe click karo.
+   Email field me likho: tiwarisanny93@gmail.com
+   (Yahan pe appointment submissions aayengi.)
+
+STEP 4: Form ID copy karo
+   Form banate hi Formspree aapko URL dega, jaise:
+   https://formspree.io/f/mknqwert
+   
+   Form ID = /f/ ke baad wala part = mknqwert
+   (Aapka alag hoga – sirf wahi code copy karo.)
+
+STEP 5: .env me paste karo
+   Project root me .env file kholo.
+   Line 3 pe likho (apna Form ID daal kar):
+   VITE_FORMSPREE_FORM_ID=mknqwert
+
+STEP 6: Server restart
+   npm run dev dubara chalao.
+
+Uske baad Submit pe email direct tiwarisanny93@gmail.com par jayegi, bina email app khole.
+
+============================================
